@@ -1,0 +1,11 @@
+{
+  "name": "gta-vc-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node web/server.mjs",
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "convert": "npm --prefix web run convert"
+  }
+}

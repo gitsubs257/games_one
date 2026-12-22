@@ -1,0 +1,27 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Game assets (local only — copyrighted & exceed GitHub 100 MB limit)
+Grand Theft Auto Vice City/
+web/game-data/
+*.tar.gz
+
+# Logs & env
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env
+.env.*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

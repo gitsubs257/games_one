@@ -1,0 +1,24 @@
+{
+  "name": "gta-vice-city-wasm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build-engine-bundle.mjs && vite",
+    "prebuild": "node scripts/build-engine-bundle.mjs",
+    "build": "vite build",
+    "postbuild": "node scripts/compress-dist.mjs",
+    "preview": "vite preview",
+    "convert": "node scripts/convert-pc-fast.mjs \"../Grand Theft Auto Vice City\" game-data",
+    "start": "node server.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.0.1"
+  },
+  "packageManager": "pnpm@10.8.1",
+  "dependencies": {
+    "@breezystack/lamejs": "1.2.7",
+    "i18next": "^26.4.3",
+    "i18next-browser-languagedetector": "^8.2.1"
+  }
+}
